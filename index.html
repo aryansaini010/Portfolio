@@ -3,417 +3,518 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aryan Saini | Full Stack Developer</title>
-  <meta name="description" content="Aryan Saini — Full Stack Developer (MERN Stack) from Rajasthan, India. Building scalable web applications and solving DSA problems." />
+  <title>Aryan Saini | Full Stack Developer (MERN)</title>
+  <meta name="description" content="Aryan Saini — Full Stack Developer specializing in MERN stack, scalable backends, and clean UIs. 250+ DSA problems solved. Open to internships & full-time roles." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:title" content="Aryan Saini | Full Stack Developer" />
+  <meta property="og:description" content="MERN stack developer building scalable apps, REST APIs, and AI-powered products." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236d7cff'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>A</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+  </div>
   <div class="progress-bar" id="progressBar"></div>
 
   <header class="navbar" id="navbar">
-    <a href="#home" class="logo">Aryan<span>.</span></a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" class="active">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="Aryan Saini home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Aryan Saini<span class="logo-dot">.</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
   <main>
+    <!-- HERO -->
     <section id="home" class="hero">
-      <div class="hero-content">
-        <p class="hero-greeting reveal">Hi there, I'm</p>
-        <h1 class="hero-name reveal">Aryan Saini</h1>
-        <h2 class="hero-role reveal">I'm a <span id="typing"></span><span class="caret">|</span></h2>
-        <p class="hero-summary reveal">
-          Full Stack Developer specializing in the MERN stack. I build scalable web
-          applications, craft clean REST APIs, and solve 250+ DSA problems on LeetCode.
-        </p>
-        <div class="hero-actions reveal">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="assets/Aryan_Saini_Resume.pdf" download class="btn btn-outline">Download Resume</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge reveal">
+            <span class="pulse-dot"></span>
+            Available for internships &amp; full-time roles
+          </div>
+          <p class="hero-greeting reveal">Hello, I'm</p>
+          <h1 class="hero-name reveal">Aryan <span class="gradient-text">Saini</span></h1>
+          <h2 class="hero-role reveal">I'm a <span id="typing"></span><span class="caret">|</span></h2>
+          <p class="hero-summary reveal">
+            Full Stack Developer specializing in the <strong>MERN stack</strong>. I build scalable
+            web apps, design clean REST APIs, and ship AI-powered products — currently interning
+            at <strong>VaultStack AI</strong>.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="assets/Aryan_Saini_Resume.pdf" download class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>
+              Download Resume
+            </a>
+          </div>
+          <div class="hero-meta reveal">
+            <div class="hero-stat"><strong>250+</strong><span>DSA problems</span></div>
+            <div class="hero-divider"></div>
+            <div class="hero-stat"><strong>6+</strong><span>Projects shipped</span></div>
+            <div class="hero-divider"></div>
+            <div class="hero-stat"><strong>30%</strong><span>API perf. boost</span></div>
+          </div>
+          <div class="hero-socials reveal">
+            <a href="https://www.linkedin.com/in/aryan-saini-325a22326/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+            <a href="https://github.com/aryansaini010" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
+            </a>
+            <a href="https://leetcode.com/u/Aryan5545/" target="_blank" rel="noopener" aria-label="LeetCode">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.48 17.72a1.13 1.13 0 0 1 0 1.6l-.74.74a4.6 4.6 0 0 1-3.26 1.35c-1.24 0-2.4-.48-3.27-1.35l-3-3A4.6 4.6 0 0 1 1.85 13.8c0-1.24.48-2.4 1.36-3.27l3.15-3.16a4.61 4.61 0 0 1 3.27-1.35c1.23 0 2.4.48 3.27 1.35l.65.65a1.13 1.13 0 1 1-1.6 1.6l-.65-.65a2.36 2.36 0 0 0-3.34 0l-3.15 3.16a2.36 2.36 0 0 0 0 3.33l3 3a2.36 2.36 0 0 0 3.33 0l.74-.74a1.13 1.13 0 0 1 1.6 0zm8.67-6.05a1.13 1.13 0 0 1-1.13 1.13h-9.19a1.13 1.13 0 1 1 0-2.26h9.19c.62 0 1.13.51 1.13 1.13zm-3.44 5.42c.44.44.44 1.16 0 1.6a6.53 6.53 0 0 1-4.64 1.93h-.68a1.13 1.13 0 1 1 0-2.26h.68c1.14 0 2.21-.44 3.02-1.26.44-.44 1.16-.44 1.62.01zm.01-10.83c-.45.44-1.17.44-1.61 0a4.25 4.25 0 0 0-3.02-1.25h-.71a1.13 1.13 0 1 1 0-2.26h.71c1.75 0 3.4.68 4.64 1.92.44.44.44 1.15-.01 1.59z"/></svg>
+            </a>
+            <a href="mailto:aryan.23cse377@rtu.ac.in" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="hero-socials reveal">
-          <a href="https://www.linkedin.com/in/aryan-saini-325a22326/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-          </a>
-          <a href="https://github.com/aryansaini010" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-          </a>
-          <a href="https://leetcode.com/u/Aryan5545/" target="_blank" rel="noopener" aria-label="LeetCode">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.48 17.72a1.13 1.13 0 0 1 0 1.6l-.74.74a4.6 4.6 0 0 1-3.26 1.35c-1.24 0-2.4-.48-3.27-1.35l-3-3A4.6 4.6 0 0 1 1.85 13.8c0-1.24.48-2.4 1.36-3.27l3.15-3.16a4.61 4.61 0 0 1 3.27-1.35c1.23 0 2.4.48 3.27 1.35l.65.65a1.13 1.13 0 1 1-1.6 1.6l-.65-.65a2.36 2.36 0 0 0-3.34 0l-3.15 3.16a2.36 2.36 0 0 0 0 3.33l3 3a2.36 2.36 0 0 0 3.33 0l.74-.74a1.13 1.13 0 0 1 1.6 0zm8.67-6.05a1.13 1.13 0 0 1-1.13 1.13h-9.19a1.13 1.13 0 1 1 0-2.26h9.19c.62 0 1.13.51 1.13 1.13zm-3.44 5.42c.44.44.44 1.16 0 1.6a6.53 6.53 0 0 1-4.64 1.93h-.68a1.13 1.13 0 1 1 0-2.26h.68c1.14 0 2.21-.44 3.02-1.26.44-.44 1.16-.44 1.62.01zm.01-10.83c-.45.44-1.17.44-1.61 0a4.25 4.25 0 0 0-3.02-1.25h-.71a1.13 1.13 0 1 1 0-2.26h.71c1.75 0 3.4.68 4.64 1.92.44.44.44 1.15-.01 1.59z"/></svg>
-          </a>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-card">
+            <div class="hero-photo-ring">
+              <img src="assets/profile.jpeg" alt="Portrait of Aryan Saini" class="hero-photo" onerror="this.closest('.hero-photo-card').style.display='none'" />
+            </div>
+            <div class="hero-photo-meta">
+              <strong>Aryan Saini</strong>
+              <span>Full Stack Developer · Rajasthan, IN</span>
+            </div>
+            <span class="hero-photo-status"><i></i>Open to work</span>
+          </div>
+          <div class="code-wrap">
+            <div class="code-card">
+              <div class="code-header">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <span class="code-title">developer.js — portfolio</span>
+              </div>
+              <pre class="code-body"><code><span class="k">const</span> <span class="v">developer</span> = {
+  name: <span class="s">'Aryan Saini'</span>,
+  role: <span class="s">'Full Stack · MERN'</span>,
+  location: <span class="s">'Rajasthan, IN'</span>,
+  stack: [<span class="s">'React'</span>, <span class="s">'Node'</span>, <span class="s">'MongoDB'</span>],
+  dsaSolved: <span class="n">250+</span>,
+  openToWork: <span class="b">true</span>,
+  hireable: <span class="f">() =></span> <span class="b">true</span>  <span class="c">▍</span>
+};</code></pre>
+              <div class="code-footer">
+                <span><i class="ok"></i> Build passing</span>
+                <span>main · production</span>
+              </div>
+            </div>
+            <div class="float-card float-1">
+              <div class="float-icon">⚡</div>
+              <div><strong>30% faster</strong><span>REST API optimization</span></div>
+            </div>
+          </div>
+          <div class="float-card float-2">
+            <div class="float-icon">🏆</div>
+            <div><strong>250+ LeetCode</strong><span>DSA problem solving</span></div>
+          </div>
         </div>
       </div>
-      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-        <span class="mouse"><span class="wheel"></span></span>
-      </a>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>React.js</span><i>◆</i><span>Node.js</span><i>◆</i><span>Express.js</span><i>◆</i><span>MongoDB</span><i>◆</i><span>TypeScript</span><i>◆</i><span>Tailwind CSS</span><i>◆</i><span>REST APIs</span><i>◆</i><span>JWT Auth</span><i>◆</i><span>Git &amp; GitHub</span><i>◆</i><span>Razorpay</span><i>◆</i>
+          <span>React.js</span><i>◆</i><span>Node.js</span><i>◆</i><span>Express.js</span><i>◆</i><span>MongoDB</span><i>◆</i><span>TypeScript</span><i>◆</i><span>Tailwind CSS</span><i>◆</i><span>REST APIs</span><i>◆</i><span>JWT Auth</span><i>◆</i><span>Git &amp; GitHub</span><i>◆</i><span>Razorpay</span><i>◆</i>
+        </div>
+      </div>
     </section>
 
+    <!-- ABOUT -->
     <section id="about" class="section">
-      <p class="section-tag reveal">Get To Know</p>
-      <h2 class="section-title reveal">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            I'm a Computer Science undergraduate at Rajasthan Technical University, Kota,
-            specializing in <strong>MERN stack development</strong> with strong problem-solving
-            and backend engineering skills.
-          </p>
-          <p>
-            I've built and deployed scalable full-stack applications including an
-            <strong>e-commerce platform</strong> and a <strong>competitive programming
-            platform</strong>. I'm currently interning at <strong>VaultStack AI</strong>,
-            building an AI-powered CRM platform, and previously completed an industry
-            internship focused on REST API optimization, responsive UI development,
-            and application performance.
-          </p>
+      <div class="container">
+        <p class="section-tag reveal"><span>01</span> Get To Know</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-sub">Engineer who cares about performance, clean code, and great UX.</p>
         </div>
-        <ul class="about-info reveal">
-          <li><span>Location</span>Rajasthan, India</li>
-          <li><span>Email</span><a href="mailto:aryan.23cse377@rtu.ac.in">aryan.23cse377@rtu.ac.in</a></li>
-          <li><span>Phone</span><a href="tel:+919024018582">+91 90240 18582</a></li>
-          <li><span>Status</span>Open to opportunities</li>
-        </ul>
-      </div>
-      <div class="stats-row">
-        <div class="stat-card reveal">
-          <h3><span class="counter" data-target="250">0</span>+</h3>
-          <p>DSA Problems Solved</p>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Computer Science undergraduate at <strong>Rajasthan Technical University, Kota</strong>,
+              specializing in <strong>MERN stack development</strong> with strong backend and problem-solving fundamentals.
+            </p>
+            <p>
+              I've built and deployed full-stack products including an <strong>e-commerce platform</strong> with
+              payments and admin analytics, and a <strong>competitive programming platform</strong> with multi-language
+              code evaluation. At <strong>VaultStack AI</strong> I'm building an AI-powered CRM with LLM workflows.
+            </p>
+            <div class="about-points">
+              <div class="about-point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Scalable REST APIs &amp; auth (JWT)</div>
+              <div class="about-point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Responsive, mobile-first interfaces</div>
+              <div class="about-point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> DSA, system design &amp; clean architecture</div>
+            </div>
+          </div>
+          <aside class="about-card reveal">
+            <div class="about-card-top">
+              <div class="avatar avatar-photo"><span>AS</span><img src="assets/profile.jpeg" alt="" onerror="this.remove()" /></div>
+              <div>
+                <h3>Aryan Saini</h3>
+                <p>Full Stack Developer · Kota, IN</p>
+              </div>
+              <span class="status"><i></i>Open to work</span>
+            </div>
+            <ul class="about-info">
+              <li><span>Location</span>Rajasthan, India</li>
+              <li><span>Email</span><a href="mailto:aryan.23cse377@rtu.ac.in">aryan.23cse377@rtu.ac.in</a></li>
+              <li><span>Phone</span><a href="tel:+919024018582">+91 90240 18582</a></li>
+              <li><span>Education</span>B.Tech CSE · RTU Kota</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Let's Work Together</a>
+          </aside>
         </div>
-        <div class="stat-card reveal">
-          <h3><span class="counter" data-target="30">0</span>%</h3>
-          <p>API Performance Boost</p>
-        </div>
-        <div class="stat-card reveal">
-          <h3><span class="counter" data-target="50">0</span>%</h3>
-          <p>Lower Mobile Bounce Rate</p>
-        </div>
-        <div class="stat-card reveal">
-          <h3><span class="counter" data-target="10">0</span>+</h3>
-          <p>Technologies Used</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <p class="section-tag reveal">What I Work With</p>
-      <h2 class="section-title reveal">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3L4 7l4 4"/><path d="M4 7h16"/><path d="M16 21l4-4-4-4"/><path d="M20 17H4"/></svg>
-          </div>
-          <h3>Languages</h3>
-          <div class="tags">
-            <span>JavaScript (ES6+)</span><span>C++</span><span>C</span><span>Python</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 8h20"/><path d="M8 21h8"/></svg>
-          </div>
-          <h3>Frontend</h3>
-          <div class="tags">
-            <span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span><span>EJS</span><span>Responsive Design</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-          </div>
-          <h3>Backend</h3>
-          <div class="tags">
-            <span>Node.js</span><span>Express.js</span><span>RESTful APIs</span><span>JWT Auth</span><span>API Design</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
-          </div>
-          <h3>Databases</h3>
-          <div class="tags">
-            <span>MongoDB</span><span>SQL</span><span>DBMS</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2A4.5 4.5 0 0 0 5 6.5c0 1.3.55 2.47 1.43 3.3A4.5 4.5 0 0 0 4.5 13.5 4.5 4.5 0 0 0 9 18h.5"/><path d="M14.5 2A4.5 4.5 0 0 1 19 6.5c0 1.3-.55 2.47-1.43 3.3a4.5 4.5 0 0 1 1.93 3.7A4.5 4.5 0 0 1 15 18h-.5"/><path d="M12 2v20"/></svg>
-          </div>
-          <h3>Core Concepts</h3>
-          <div class="tags">
-            <span>DSA</span><span>OOP</span><span>System Design</span><span>Encryption/Decryption</span><span>Problem Solving</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a5 5 0 0 0-6.6 6.6L3 18v3h3l5.1-5.1a5 5 0 0 0 6.6-6.6L14 13l-3-3 3.7-3.7z"/></svg>
-          </div>
-          <h3>Tools &amp; Platforms</h3>
-          <div class="tags">
-            <span>Git</span><span>GitHub</span><span>Vercel</span><span>Razorpay</span><span>Payment Gateways</span><span>Cloud Computing</span><span>Agile</span>
-          </div>
+        <div class="stats-row">
+          <div class="stat-card reveal"><h3><span class="counter" data-target="250">0</span>+</h3><p>DSA Problems Solved</p></div>
+          <div class="stat-card reveal"><h3><span class="counter" data-target="30">0</span>%</h3><p>API Performance Boost</p></div>
+          <div class="stat-card reveal"><h3><span class="counter" data-target="50">0</span>%</h3><p>Lower Mobile Bounce Rate</p></div>
+          <div class="stat-card reveal"><h3><span class="counter" data-target="10">0</span>+</h3><p>Technologies Used</p></div>
         </div>
       </div>
     </section>
 
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <p class="section-tag reveal"><span>02</span> What I Work With</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-sub">A practical toolkit for shipping end-to-end products.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3L4 7l4 4"/><path d="M4 7h16"/><path d="M16 21l4-4-4-4"/><path d="M20 17H4"/></svg></div>
+            <h3>Languages</h3>
+            <p class="skill-desc">Core programming foundations</p>
+            <div class="tags"><span>JavaScript (ES6+)</span><span>C++</span><span>C</span><span>Python</span></div>
+            <div class="meter"><i style="width:92%"></i></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 8h20"/><path d="M8 21h8"/></svg></div>
+            <h3>Frontend</h3>
+            <p class="skill-desc">Responsive, accessible UIs</p>
+            <div class="tags"><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span><span>EJS</span></div>
+            <div class="meter"><i style="width:88%"></i></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+            <h3>Backend</h3>
+            <p class="skill-desc">APIs, auth &amp; business logic</p>
+            <div class="tags"><span>Node.js</span><span>Express.js</span><span>RESTful APIs</span><span>JWT Auth</span><span>API Design</span></div>
+            <div class="meter"><i style="width:90%"></i></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
+            <h3>Databases</h3>
+            <p class="skill-desc">Modeling &amp; optimization</p>
+            <div class="tags"><span>MongoDB</span><span>SQL</span><span>DBMS</span></div>
+            <div class="meter"><i style="width:84%"></i></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2A4.5 4.5 0 0 0 5 6.5c0 1.3.55 2.47 1.43 3.3A4.5 4.5 0 0 0 4.5 13.5 4.5 4.5 0 0 0 9 18h.5"/><path d="M14.5 2A4.5 4.5 0 0 1 19 6.5c0 1.3-.55 2.47-1.43 3.3a4.5 4.5 0 0 1 1.93 3.7A4.5 4.5 0 0 1 15 18h-.5"/><path d="M12 2v20"/></svg></div>
+            <h3>Core Concepts</h3>
+            <p class="skill-desc">Engineering fundamentals</p>
+            <div class="tags"><span>DSA</span><span>OOP</span><span>System Design</span><span>Encryption</span></div>
+            <div class="meter"><i style="width:86%"></i></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a5 5 0 0 0-6.6 6.6L3 18v3h3l5.1-5.1a5 5 0 0 0 6.6-6.6L14 13l-3-3 3.7-3.7z"/></svg></div>
+            <h3>Tools &amp; Platforms</h3>
+            <p class="skill-desc">Shipping &amp; collaboration</p>
+            <div class="tags"><span>Git</span><span>GitHub</span><span>Vercel</span><span>Razorpay</span><span>Cloud</span><span>Agile</span></div>
+            <div class="meter"><i style="width:82%"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
     <section id="experience" class="section">
-      <p class="section-tag reveal">Where I've Worked</p>
-      <h2 class="section-title reveal">Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-date">Aug 14, 2025 — Present</span>
-            <h3>Software Development Intern</h3>
-            <h4>VaultStack AI</h4>
-            <ul>
-              <li>Currently building <strong>CRM AI</strong>, an intelligent customer relationship management platform at VaultStack AI, a company focused on domain-specific and secure AI intelligence.</li>
-              <li>Developing AI-driven features such as smart lead insights, automated interaction summaries, and conversational data queries by integrating LLMs into the CRM workflow.</li>
-              <li>Building scalable backend services and responsive dashboards to manage customers, sales pipelines, and AI-generated recommendations.</li>
-            </ul>
-            <div class="tags">
-              <span>AI Integration</span><span>LLMs</span><span>MERN Stack</span><span>REST APIs</span>
+      <div class="container">
+        <p class="section-tag reveal"><span>03</span> Where I've Worked</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Experience</h2>
+          <p class="section-sub">Real-world impact across startups and client work.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">Aug 2025 — Present</span>
+                <span class="timeline-pill">Current</span>
+              </div>
+              <h3>Software Development Intern</h3>
+              <h4><span class="company-mark">V</span> VaultStack AI · Remote</h4>
+              <ul>
+                <li>Building <strong>CRM AI</strong>, an intelligent customer relationship platform focused on secure, domain-specific AI.</li>
+                <li>Integrating LLMs for smart lead insights, automated interaction summaries, and conversational data queries.</li>
+                <li>Developing scalable backend services and responsive dashboards for pipelines and AI recommendations.</li>
+              </ul>
+              <div class="tags"><span>AI Integration</span><span>LLMs</span><span>MERN Stack</span><span>REST APIs</span></div>
             </div>
           </div>
-        </div>
-
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <span class="timeline-date">Jun 2025 — Jul 2025</span>
-            <h3>Web Development Intern</h3>
-            <h4>Fuel IT Online</h4>
-            <ul>
-              <li>Engineered RESTful APIs for user and order management modules, improving API response performance by 30% through optimized backend data handling.</li>
-              <li>Developed responsive mobile-first UI components using Bootstrap and EJS, reducing mobile bounce rate by 50% across key user workflows.</li>
-            </ul>
-            <div class="tags">
-              <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Bootstrap</span><span>EJS</span>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">Jun 2025 — Jul 2025</span>
+                <span class="timeline-pill muted">Internship</span>
+              </div>
+              <h3>Web Development Intern</h3>
+              <h4><span class="company-mark f">F</span> Fuel IT Online · Remote</h4>
+              <ul>
+                <li>Engineered RESTful APIs for user and order modules — improved response performance by <strong>30%</strong>.</li>
+                <li>Built responsive mobile-first UI components with Bootstrap and EJS — cut mobile bounce rate by <strong>50%</strong>.</li>
+              </ul>
+              <div class="tags"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Bootstrap</span><span>EJS</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <p class="section-tag reveal">What I've Built</p>
-      <h2 class="section-title reveal">Projects</h2>
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-top">
-            <img class="project-thumb" src="assets/shots/laptopstore.png" alt="Laptop Store homepage" loading="lazy" />
-            <div class="project-links">
-              <a href="https://laptop-store-drab.vercel.app" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-              </a>
-              <a href="https://github.com/aryansaini010/Laptop-Store" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-              </a>
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="section-tag reveal"><span>04</span> What I've Built</p>
+        <div class="section-head split reveal">
+          <div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-sub">Selected work — full-stack apps, platforms, and polished clones.</p>
+          </div>
+          <a class="link-arrow" href="https://github.com/aryansaini010" target="_blank" rel="noopener">View all on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card featured reveal">
+            <div class="project-media">
+              <img class="project-thumb" src="assets/shots/laptopstore.png" alt="Laptop Store homepage" loading="lazy" />
+              <span class="project-badge">Full Stack · Featured</span>
             </div>
-          </div>
-          <h3>Laptop Store</h3>
-          <p class="project-sub">Full Stack E-commerce Platform</p>
-          <p>
-            Complete MERN stack e-commerce platform with 7+ laptop categories, secure Razorpay
-            payment integration, authentication, cart functionality, and order management — plus an
-            admin dashboard with role-based access, CRUD operations, analytics charts, filtering and sorting.
-          </p>
-          <div class="tags">
-            <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Razorpay</span><span>JWT</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-top">
-            <img class="project-thumb" src="assets/shots/codearena.png" alt="Code Arena homepage" loading="lazy" />
-            <div class="project-links">
-              <a href="https://code-arena-lake.vercel.app/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-              </a>
-              <a href="https://github.com/aryansaini010/CodeArena" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-              </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Laptop Store</h3>
+                <div class="project-links">
+                  <a href="https://laptop-store-drab.vercel.app" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
+                  <a href="https://github.com/aryansaini010/Laptop-Store" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+                </div>
+              </div>
+              <p class="project-sub">Full Stack E-commerce Platform</p>
+              <p>MERN e-commerce with 7+ categories, Razorpay payments, auth, cart, order management, and an admin dashboard with role-based access, CRUD, charts, and filtering.</p>
+              <div class="tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Razorpay</span><span>JWT</span></div>
             </div>
-          </div>
-          <h3>Code Arena</h3>
-          <p class="project-sub">Competitive Programming Platform</p>
-          <p>
-            LeetCode-style competitive programming platform built with MERN stack and TypeScript,
-            featuring secure authentication, coding problems, a leaderboard system, and an automated
-            multi-language code evaluation engine with instant verdict feedback.
-          </p>
-          <div class="tags">
-            <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>TypeScript</span>
-          </div>
-        </article>
+          </article>
 
-        <article class="project-card reveal">
-          <div class="project-top">
-            <div class="project-glow g3"></div>
-          </div>
-          <h3>Finding Nearby Cabs</h3>
-          <p class="project-sub">C++ Geolocation System</p>
-          <p>
-            C++ application using the great circle distance formula to compute the shortest distance between two
-            points on Earth and locate the nearest cab to a user's live location — integrating GPS tracking,
-            geolocation, Map APIs, and payment gateway concepts for real-time results.
-          </p>
-          <div class="tags">
-            <span>C++</span><span>GPS Tracking</span><span>Geolocation</span><span>DBMS</span><span>Map APIs</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-top">
-            <img class="project-thumb" src="assets/shots/passwordmanager.png" alt="Password Manager repository" loading="lazy" />
-            <div class="project-links">
-              <a href="https://github.com/aryansaini010/Password-Manager-Cpp" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-              </a>
+          <article class="project-card featured reveal">
+            <div class="project-media">
+              <img class="project-thumb" src="assets/shots/codearena.png" alt="Code Arena homepage" loading="lazy" />
+              <span class="project-badge">MERN + TypeScript</span>
             </div>
-          </div>
-          <h3>Password Manager</h3>
-          <p class="project-sub">Secure Credential Storage Application</p>
-          <p>
-            Offline password manager built with C++ and Qt, providing a GUI to securely store
-            usernames and passwords behind an additional application-level access layer, with
-            encryption/decryption that protects stored credentials and decrypts data only on demand.
-          </p>
-          <div class="tags">
-            <span>C++</span><span>GUI</span><span>Encryption/Decryption</span><span>DSA</span><span>Secure Storage</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-top">
-            <img class="project-thumb" src="assets/shots/bluecanva.png" alt="Bluecanva homepage" loading="lazy" />
-            <div class="project-links">
-              <a href="https://aryansaini010.github.io/bluecanva/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-              </a>
-              <a href="https://github.com/aryansaini010/bluecanva" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-              </a>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Code Arena</h3>
+                <div class="project-links">
+                  <a href="https://code-arena-lake.vercel.app/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
+                  <a href="https://github.com/aryansaini010/CodeArena" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+                </div>
+              </div>
+              <p class="project-sub">Competitive Programming Platform</p>
+              <p>LeetCode-style platform with secure auth, problem set, leaderboard, and an automated multi-language evaluation engine with instant verdicts.</p>
+              <div class="tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>TypeScript</span></div>
             </div>
-          </div>
-          <h3>Bluecanva — Magma Clone</h3>
-          <p class="project-sub">Web3 Real Estate Landing Page (Clone)</p>
-          <p>
-            Pixel-faithful clone of the Magma Web3 real estate landing page, featuring video heroes,
-            scroll-driven canvas animations, parallax effects, and animated counters — built with
-            vanilla JavaScript, GSAP ScrollTrigger, and Locomotive Scroll.
-          </p>
-          <div class="tags">
-            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span><span>Locomotive Scroll</span>
-          </div>
-        </article>
+          </article>
 
-        <article class="project-card reveal">
-          <div class="project-top">
-            <img class="project-thumb" src="assets/shots/videen.png" alt="Videen Studio homepage" loading="lazy" />
-            <div class="project-links">
-              <a href="https://aryansaini010.github.io/videen/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-              </a>
-              <a href="https://github.com/aryansaini010/videen" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-              </a>
+          <article class="project-card reveal">
+            <div class="project-media sm">
+              <div class="project-glow g3">⌖</div>
+              <span class="project-badge">C++ · Systems</span>
             </div>
-          </div>
-          <h3>Videen Studio</h3>
-          <p class="project-sub">Video Production Studio Website (Clone)</p>
-          <p>
-            Responsive video-production studio website clone with smooth scrolling, hover-reveal
-            portfolio grid, and scroll-based interactions implemented using GSAP, ScrollTrigger,
-            and Locomotive Scroll.
-          </p>
-          <div class="tags">
-            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span><span>Locomotive Scroll</span>
-          </div>
-        </article>
+            <div class="project-body">
+              <h3>Finding Nearby Cabs</h3>
+              <p class="project-sub">C++ Geolocation System</p>
+              <p>C++ app using the great-circle distance formula to find the nearest cab to live GPS location — with geolocation, map APIs, and payment concepts.</p>
+              <div class="tags"><span>C++</span><span>GPS Tracking</span><span>Geolocation</span><span>DBMS</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media sm">
+              <img class="project-thumb" src="assets/shots/passwordmanager.png" alt="Password Manager repository" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Password Manager</h3>
+                <div class="project-links">
+                  <a href="https://github.com/aryansaini010/Password-Manager-Cpp" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+                </div>
+              </div>
+              <p class="project-sub">Secure Credential Storage</p>
+              <p>Offline C++ &amp; Qt GUI manager that encrypts credentials at rest and decrypts only on demand behind an app-level access layer.</p>
+              <div class="tags"><span>C++</span><span>Qt GUI</span><span>Encryption</span><span>DSA</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media sm">
+              <img class="project-thumb" src="assets/shots/bluecanva.png" alt="Bluecanva homepage" loading="lazy" />
+              <div class="project-links overlay">
+                <a href="https://aryansaini010.github.io/bluecanva/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
+                <a href="https://github.com/aryansaini010/bluecanva" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Bluecanva — Magma Clone</h3>
+              <p class="project-sub">Web3 Landing Page</p>
+              <p>Pixel-faithful Magma clone with video heroes, scroll-driven canvas, parallax, and animated counters using GSAP + Locomotive.</p>
+              <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media sm">
+              <img class="project-thumb" src="assets/shots/videen.png" alt="Videen Studio homepage" loading="lazy" />
+              <div class="project-links overlay">
+                <a href="https://aryansaini010.github.io/videen/" target="_blank" rel="noopener" aria-label="Live site" title="Live Demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg></a>
+                <a href="https://github.com/aryansaini010/videen" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub Repository"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Videen Studio</h3>
+              <p class="project-sub">Video Production Website</p>
+              <p>Responsive studio site with smooth scrolling, hover-reveal portfolio grid, and scroll interactions via GSAP ScrollTrigger.</p>
+              <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP</span></div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- EDUCATION -->
     <section id="education" class="section">
-      <p class="section-tag reveal">Where I Studied</p>
-      <h2 class="section-title reveal">Education</h2>
-      <div class="edu-card reveal">
-        <div class="edu-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+      <div class="container">
+        <p class="section-tag reveal"><span>05</span> Where I Studied</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Education</h2>
         </div>
-        <div class="edu-info">
-          <span class="edu-date">2023 — Present · CGPA: 8.47</span>
-          <h3>B.Tech in Computer Science &amp; Engineering</h3>
-          <p>Rajasthan Technical University, Kota</p>
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <div class="edu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+            <div class="edu-info">
+              <div class="edu-top"><span class="edu-date">2023 — 2027</span><span class="edu-cgpa">CGPA 8.47</span></div>
+              <h3>B.Tech in Computer Science &amp; Engineering</h3>
+              <p>Rajasthan Technical University, Kota</p>
+              <p class="edu-extra">Coursework: DSA, OOP, DBMS, Operating Systems, Computer Networks</p>
+            </div>
+          </div>
+          <div class="edu-side reveal">
+            <div class="mini-card"><strong>250+</strong><span>LeetCode problems</span></div>
+            <div class="mini-card"><strong>2</strong><span>Internships</span></div>
+            <div class="mini-card"><strong>6+</strong><span>Major projects</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <p class="section-tag reveal">Let's Connect</p>
-      <h2 class="section-title reveal">Get In Touch</h2>
-      <p class="contact-lead reveal">
-        I'm currently open to internships, full-time roles, and freelance work.
-        Whether you have a question or just want to say hi — my inbox is always open.
-      </p>
-      <div class="contact-grid">
-        <a href="mailto:aryan.23cse377@rtu.ac.in" class="contact-card reveal">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg>
-          </div>
-          <div>
-            <h3>Email</h3>
-            <p>aryan.23cse377@rtu.ac.in</p>
-          </div>
-        </a>
-        <a href="tel:+919024018582" class="contact-card reveal">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-          </div>
-          <div>
-            <h3>Phone</h3>
-            <p>+91 90240 18582</p>
-          </div>
-        </a>
-        <div class="contact-card static reveal">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <div>
-            <h3>Location</h3>
-            <p>Rajasthan, India</p>
-          </div>
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <p class="section-tag reveal"><span>06</span> Let's Connect</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-sub">Open to internships, full-time roles, and freelance work. My inbox is always open.</p>
         </div>
-      </div>
-      <div class="hero-socials contact-socials reveal">
-        <a href="https://www.linkedin.com/in/aryan-saini-325a22326/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-        </a>
-        <a href="https://github.com/aryansaini010" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg>
-        </a>
-        <a href="https://leetcode.com/u/Aryan5545/" target="_blank" rel="noopener" aria-label="LeetCode">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.48 17.72a1.13 1.13 0 0 1 0 1.6l-.74.74a4.6 4.6 0 0 1-3.26 1.35c-1.24 0-2.4-.48-3.27-1.35l-3-3A4.6 4.6 0 0 1 1.85 13.8c0-1.24.48-2.4 1.36-3.27l3.15-3.16a4.61 4.61 0 0 1 3.27-1.35c1.23 0 2.4.48 3.27 1.35l.65.65a1.13 1.13 0 1 1-1.6 1.6l-.65-.65a2.36 2.36 0 0 0-3.34 0l-3.15 3.16a2.36 2.36 0 0 0 0 3.33l3 3a2.36 2.36 0 0 0 3.33 0l.74-.74a1.13 1.13 0 0 1 1.6 0zm8.67-6.05a1.13 1.13 0 0 1-1.13 1.13h-9.19a1.13 1.13 0 1 1 0-2.26h9.19c.62 0 1.13.51 1.13 1.13zm-3.44 5.42c.44.44.44 1.16 0 1.6a6.53 6.53 0 0 1-4.64 1.93h-.68a1.13 1.13 0 1 1 0-2.26h.68c1.14 0 2.21-.44 3.02-1.26.44-.44 1.16-.44 1.62.01zm.01-10.83c-.45.44-1.17.44-1.61 0a4.25 4.25 0 0 0-3.02-1.25h-.71a1.13 1.13 0 1 1 0-2.26h.71c1.75 0 3.4.68 4.64 1.92.44.44.44 1.15-.01 1.59z"/></svg>
-        </a>
+        <div class="contact-grid">
+          <div class="contact-left">
+            <a href="mailto:aryan.23cse377@rtu.ac.in" class="contact-card reveal">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg></div>
+              <div><h3>Email</h3><p>aryan.23cse377@rtu.ac.in</p></div>
+              <span class="contact-arrow">→</span>
+            </a>
+            <a href="tel:+919024018582" class="contact-card reveal">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+              <div><h3>Phone</h3><p>+91 90240 18582</p></div>
+              <span class="contact-arrow">→</span>
+            </a>
+            <div class="contact-card static reveal">
+              <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><h3>Location</h3><p>Rajasthan, India · Open to remote</p></div>
+            </div>
+            <div class="hero-socials contact-socials reveal">
+              <a href="https://www.linkedin.com/in/aryan-saini-325a22326/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+              <a href="https://github.com/aryansaini010" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
+              <a href="https://leetcode.com/u/Aryan5545/" target="_blank" rel="noopener" aria-label="LeetCode"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.48 17.72a1.13 1.13 0 0 1 0 1.6l-.74.74a4.6 4.6 0 0 1-3.26 1.35c-1.24 0-2.4-.48-3.27-1.35l-3-3A4.6 4.6 0 0 1 1.85 13.8c0-1.24.48-2.4 1.36-3.27l3.15-3.16a4.61 4.61 0 0 1 3.27-1.35c1.23 0 2.4.48 3.27 1.35l.65.65a1.13 1.13 0 1 1-1.6 1.6l-.65-.65a2.36 2.36 0 0 0-3.34 0l-3.15 3.16a2.36 2.36 0 0 0 0 3.33l3 3a2.36 2.36 0 0 0 3.33 0l.74-.74a1.13 1.13 0 0 1 1.6 0zm8.67-6.05a1.13 1.13 0 0 1-1.13 1.13h-9.19a1.13 1.13 0 1 1 0-2.26h9.19c.62 0 1.13.51 1.13 1.13zm-3.44 5.42c.44.44.44 1.16 0 1.6a6.53 6.53 0 0 1-4.64 1.93h-.68a1.13 1.13 0 1 1 0-2.26h.68c1.14 0 2.21-.44 3.02-1.26.44-.44 1.16-.44 1.62.01zm.01-10.83c-.45.44-1.17.44-1.61 0a4.25 4.25 0 0 0-3.02-1.25h-.71a1.13 1.13 0 1 1 0-2.26h.71c1.75 0 3.4.68 4.64 1.92.44.44.44 1.15-.01 1.59z"/></svg></a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" placeholder="Project inquiry, internship, hello…" />
+            </div>
+            <div class="form-field">
+              <label for="cf-msg">Message</label>
+              <textarea id="cf-msg" name="message" rows="5" placeholder="Tell me about your project, timeline, and goals…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Designed &amp; Built by Aryan Saini</p>
+    <div class="container footer-inner">
+      <a href="#home" class="logo"><span class="logo-mark sm">A</span><span class="logo-text">Aryan Saini<span class="logo-dot">.</span></span></a>
+      <p>Designed &amp; built by <strong>Aryan Saini</strong> · © <span id="year"></span> · All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/aryansaini010" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/aryan-saini-325a22326/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Aryan_Saini_Resume.pdf" download>Resume</a>
+      </div>
+    </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" aria-label="Back to top">
