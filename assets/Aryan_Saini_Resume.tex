@@ -1,120 +1,159 @@
-\documentclass[a4paper,10pt]{article}
+\documentclass[a4paper,10.5pt]{article}
 
-\usepackage[left=0.55in,right=0.55in,top=0.5in,bottom=0.5in]{geometry}
-\usepackage[rgb]{xcolor}
-\definecolor{primary}{RGB}{30, 58, 138}
-\definecolor{darktext}{RGB}{35, 35, 45}
-\definecolor{graytext}{RGB}{90, 90, 100}
-\usepackage{titlesec}
+\usepackage[left=0.40in,right=0.40in,top=0.28in,bottom=0.26in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{0645AD}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue]{hyperref}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{tabularx}
-\usepackage{setspace}
+\usepackage{titlesec}
 
 \pagestyle{empty}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% Global spacing
 \setlength{\parindent}{0pt}
-\setstretch{1.02}
+\setlength{\parskip}{0pt}
 
-\titleformat{\section}{\large\bfseries\color{primary}}{}{0em}{}[\titlerule]
-\titlespacing{\section}{0pt}{10pt}{6pt}
+% Section formatting
+\titleformat{\section}
+{\Large\bfseries}
+{}{0em}{}[\titlerule]
 
-\newcommand{\entry}[4]{%
-  {\textbf{#1}} \hfill {\small\color{graytext}#2}\\
-  {\itshape #3} \hfill {\small\color{graytext}#4}\\[1pt]
-}
+\titlespacing*{\section}{0pt}{4pt}{2pt}
 
-\setlist[itemize]{leftmargin=14pt, itemsep=1pt, topsep=2pt, parsep=0pt}
+% Itemize spacing
+\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt}
 
+\emergencystretch=2em
 \begin{document}
 
-%----------HEADER----------
 \begin{center}
-  {\Huge\bfseries Aryan Saini}\\[4pt]
-  \textbf{Full Stack Developer (MERN Stack)}\\[4pt]
-  Rajasthan, India \;|\; +91 90240 18582 \;|\; \href{mailto:aryan.23cse377@rtu.ac.in}{aryan.23cse377@rtu.ac.in}\\[2pt]
-  \href{https://www.linkedin.com/in/aryan-saini-325a22326/}{LinkedIn} \;|\;
-  \href{https://github.com/aryansaini010}{GitHub} \;|\;
-  \href{https://leetcode.com/u/Aryan5545/}{LeetCode}
+
+{\Huge \textbf{ARYAN SAINI}} \\[3pt]
+
+{\large Full Stack Developer \textbullet\ MERN Stack \textbullet\ Rajasthan, India} \\[4pt]
+
+\href{mailto:aryan.23cse377@rtu.ac.in}{aryan.23cse377@rtu.ac.in}
+\;|\;
++91 9024018582
+\;|\;
+\href{https://www.linkedin.com/in/aryan-saini-325a22326/}{LinkedIn}
+\;|\;
+\href{https://github.com/aryansaini010}{GitHub}
+\;|\;
+\href{https://leetcode.com/u/Aryan5545}{LeetCode}
+\;|\;
+\href{https://aryansaini.vercel.app/}{Portfolio}
+
 \end{center}
 
-%----------SUMMARY----------
-\section{Summary}
-Full Stack Developer specializing in the MERN stack with strong problem-solving and backend engineering skills. Currently interning at VaultStack AI, building an AI-powered CRM platform. Solved 250+ DSA problems on LeetCode.
+\vspace{-2pt}
 
-%----------TECHNICAL SKILLS----------
-\section{Technical Skills}
-\textbf{Languages:} JavaScript (ES6+), C++, C, Python\\
-\textbf{Frontend:} React.js, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS, Responsive Design\\
-\textbf{Backend:} Node.js, Express.js, RESTful APIs, JWT Auth, API Design\\
-\textbf{Databases:} MongoDB, SQL, DBMS\\
-\textbf{Core Concepts:} DSA, OOP, System Design, Encryption/Decryption\\
-\textbf{Tools \& Platforms:} Git, GitHub, Vercel, Razorpay, Payment Gateways, Cloud Computing, Agile
+% SUMMARY
+\section*{SUMMARY}
 
-%----------EXPERIENCE----------
-\section{Experience}
+Computer Science undergraduate specializing in MERN stack (MongoDB, Express.js, React.js, Node.js) development with strong problem-solving, Data Structures \& Algorithms (DSA), and backend engineering skills. Experienced in building scalable full-stack web applications, RESTful API design, secure authentication systems, and responsive UI development. Built projects spanning e-commerce, competitive programming, and security tools using C++, JavaScript, TypeScript, and modern web technologies. Completed internships at VaultStack AI (company data collection for an agentic CRM) and Fuel IT Online (REST API optimization and responsive UI).
 
-\entry{VaultStack AI}{Aug 14, 2025 --- Present}{Software Development Intern}{Remote / On-site}
+% SKILLS
+\section*{TECHNICAL SKILLS}
+
+\textbf{Languages:} JavaScript (ES6+), TypeScript, C++, C, Python, SQL \\[1pt]
+\textbf{Frontend:} React.js, Redux Toolkit, HTML5, CSS3, Tailwind CSS, Bootstrap, EJS, Responsive Web Design \\[1pt]
+\textbf{Backend:} Node.js, Express.js, FastAPI, REST APIs, JWT Authentication, Role-Based Access Control \\[1pt]
+\textbf{Databases:} MongoDB, Mongoose, SQLite, SQL, Database Management Systems (DBMS) \\[1pt]
+\textbf{Data \& AI:} Web Scraping, Data Collection, SearXNG, Firecrawl, SearchJev, Ollama (LLM Integration) \\[1pt]
+\textbf{Core Concepts:} Data Structures \& Algorithms, OOP, System Design, Encryption, Problem Solving \\[1pt]
+\textbf{Tools:} Git, GitHub, Docker Compose, Vercel, pytest, Qt, Razorpay Payment Gateway, Agile Methodology
+
+% EXPERIENCE
+\section*{EXPERIENCE}
+
+\textbf{Software Development Intern | VaultStack AI}
+\hfill
+Aug 2026 -- Dec 2026
+
 \begin{itemize}
-  \item Currently building \textbf{CRM AI}, an intelligent customer relationship management platform at VaultStack AI, a company focused on domain-specific and secure AI intelligence.
-  \item Developing AI-driven features such as smart lead insights, automated interaction summaries, and conversational data queries by integrating LLMs into the CRM workflow.
-  \item Building scalable backend services and responsive dashboards to manage customers, sales pipelines, and AI-generated recommendations.
+\item Worked on an agentic CRM, mainly on collecting and scraping company data using SearXNG, Firecrawl and SearchJev.
+\item \textbf{Prospect Intelligence} (\href{https://github.com/aryansaini010/Person-company-data-Scraper}{GitHub}): built a Python/FastAPI pipeline producing company and person briefs with cited evidence, claim-to-source verification and SSRF protection.
+\item \textbf{Platform DNA} (\href{https://github.com/aryansaini010/Platform-DNA}{GitHub}): built a FastAPI and React tool that researches OTT streaming companies and generates validated reports, exportable as Markdown or PDF.
 \end{itemize}
 
-\vspace{4pt}
-\entry{Fuel IT Online}{Jun 2025 --- Jul 2025}{Web Development Intern}{Remote / On-site}
+\vspace{1pt}
+
+\textbf{Web Development Intern | Fuel IT Online}
+\hfill
+Jun 2025 -- Jul 2025
+
 \begin{itemize}
-  \item Engineered RESTful APIs for user and order management modules, improving API response performance by 30\% through optimized backend data handling.
-  \item Developed responsive mobile-first UI components using Bootstrap and EJS, reducing mobile bounce rate by 50\% across key user workflows.
+
+\item Engineered RESTful APIs for user and order management modules, improving API response performance by 30\% through optimized backend data handling.
+
+\item Developed responsive mobile-first UI components using Bootstrap and EJS, reducing mobile bounce rate by 50\% across important user workflows.
+
 \end{itemize}
 
-%----------PROJECTS----------
-\section{Projects}
+% PROJECTS
+\section*{PROJECTS}
 
-\entry{Laptop Store --- Full Stack E-commerce Platform}{\href{https://laptop-store-drab.vercel.app}{Live} | \href{https://github.com/aryansaini010/Laptop-Store}{GitHub}}{React.js, Node.js, Express.js, MongoDB, Razorpay, JWT}{}
+\textbf{Laptop Store --- Full Stack E-commerce Platform}
+\hfill
+\href{https://laptop-store-drab.vercel.app/}{Live}
+\;|\;
+\href{https://github.com/aryansaini010/Laptop-Store}{GitHub}
+
 \begin{itemize}
-  \item Complete MERN stack e-commerce platform with 7+ laptop categories, secure Razorpay payment integration, authentication, cart functionality, and order management.
-  \item Includes an admin dashboard with role-based access, CRUD operations, analytics charts, filtering and sorting.
+\item Built an e-commerce platform with Node.js, Express.js, MongoDB and an HTML/CSS/JavaScript frontend, featuring Razorpay payments, cart, address and order management.
+\item Secured REST APIs with JWT authentication and bcrypt password hashing; built an admin dashboard with role-based access, product CRUD, order status updates and Chart.js analytics.
 \end{itemize}
 
-\vspace{3pt}
-\entry{Code Arena --- Competitive Programming Platform}{\href{https://code-arena-lake.vercel.app/}{Live} | \href{https://github.com/aryansaini010/CodeArena}{GitHub}}{MongoDB, Express.js, React.js, Node.js, TypeScript}{}
+\vspace{1pt}
+
+\textbf{CodeArena --- Competitive Programming Platform}
+\hfill
+\href{https://code-arena-lake.vercel.app/}{Live}
+\;|\;
+\href{https://github.com/aryansaini010/CodeArena}{GitHub}
+
 \begin{itemize}
-  \item LeetCode-style competitive programming platform featuring secure authentication, coding problems, a leaderboard system, and an automated multi-language code evaluation engine with instant verdict feedback.
+\item Developed a LeetCode-style platform using React, TypeScript, Redux Toolkit, Express.js and MongoDB, with a Monaco code editor, leaderboard, contests and discussions.
+\item Implemented access/refresh-token authentication with HTTP-only cookies and a submission pipeline that integrates the Judge0 API to evaluate code against test cases.
 \end{itemize}
 
-\vspace{3pt}
-\entry{Bluecanva (Magma Clone) --- Web3 Real Estate Landing Page}{\href{https://aryansaini010.github.io/bluecanva/}{Live} | \href{https://github.com/aryansaini010/bluecanva}{GitHub}}{HTML5, CSS3, JavaScript, GSAP, Locomotive Scroll}{}
+\vspace{1pt}
+
+\vspace{1pt}
+
+\textbf{Password Manager --- Secure Credential Storage Application}
+\hfill
+\href{https://github.com/aryansaini010/Password-Manager-Cpp}{GitHub}
+
 \begin{itemize}
-  \item Pixel-faithful clone of the Magma Web3 real estate landing page with video heroes, scroll-driven canvas animations, parallax effects, and animated counters.
+\item Built a desktop password manager in C++17 and Qt with a master-password login, a password generator and copy-to-clipboard.
+\item Protected the local vault with PBKDF2-style (HMAC-SHA256) key derivation, random salt and IV, encryption and HMAC integrity checks.
 \end{itemize}
 
-\vspace{3pt}
-\entry{Videen Studio --- Video Production Studio Website}{\href{https://aryansaini010.github.io/videen/}{Live} | \href{https://github.com/aryansaini010/videen}{GitHub}}{HTML5, CSS3, JavaScript, GSAP, Locomotive Scroll}{}
+% ACHIEVEMENTS
+\section*{ACHIEVEMENTS}
+
 \begin{itemize}
-  \item Responsive studio-style website clone with smooth scrolling, hover-reveal portfolio grid, and scroll-based interactions using GSAP and Locomotive Scroll.
+
+\item Solved 250+ DSA problems on LeetCode, covering arrays, graphs, trees, recursion, and dynamic programming.
+
+
 \end{itemize}
 
-\vspace{3pt}
-\entry{Password Manager --- Secure Credential Storage Application}{\href{https://github.com/aryansaini010/Password-Manager-Cpp}{GitHub}}{C++, Qt, GUI, Encryption/Decryption, DSA}{}
-\begin{itemize}
-  \item Offline password manager built with C++ and Qt, providing a GUI to securely store credentials behind an additional application-level access layer with encryption/decryption on demand.
-\end{itemize}
+% EDUCATION
+\section*{EDUCATION}
 
-\vspace{3pt}
-\entry{Finding Nearby Cabs --- C++ Geolocation System}{}{C++, GPS Tracking, Geolocation, DBMS, Map APIs}{}
-\begin{itemize}
-  \item C++ application using the great circle distance formula to locate the nearest cab to a user's live location, integrating GPS tracking, geolocation, Map APIs, and payment gateway concepts.
-\end{itemize}
+\textbf{B.Tech in Computer Science \& Engineering} \hfill 2023 -- Present \\[2pt]
+Rajasthan Technical University, Kota \;|\; CGPA: 8.47
 
-%----------EDUCATION----------
-\section{Education}
+% LANGUAGES
+\section*{LANGUAGES}
 
-\entry{Rajasthan Technical University, Kota}{2023 --- Present}{B.Tech in Computer Science \& Engineering}{CGPA: 8.47}
-
-%----------ACHIEVEMENTS----------
-\section{Achievements}
-\begin{itemize}
-  \item Solved 250+ Data Structures and Algorithms problems on \href{https://leetcode.com/u/Aryan5545/}{LeetCode}.
-\end{itemize}
+English \textbullet\ Hindi
 
 \end{document}
