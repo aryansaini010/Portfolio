@@ -64,10 +64,10 @@ document.querySelectorAll("main section[id]").forEach((s) => activeObserver.obse
 
 // Typing effect
 const roles = [
+  "Software Engineer",
   "Full Stack Developer",
-  "MERN Stack Specialist",
   "Backend Engineer",
-  "Competitive Programmer"
+  "Problem Solver"
 ];
 const typingEl = document.getElementById("typing");
 let roleIndex = 0;
