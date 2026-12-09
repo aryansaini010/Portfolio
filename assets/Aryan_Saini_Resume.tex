@@ -22,10 +22,10 @@
 {\Large\bfseries}
 {}{0em}{}[\titlerule]
 
-\titlespacing*{\section}{0pt}{4pt}{2pt}
+\titlespacing*{\section}{0pt}{10pt}{3pt}
 
 % Itemize spacing
-\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt}
+\setlist[itemize]{leftmargin=1.1em, itemsep=1.5pt, topsep=1pt, parsep=0pt}
 
 \emergencystretch=2em
 \begin{document}
@@ -113,6 +113,7 @@ Jun 2025 -- Jul 2025
 \begin{itemize}
 \item Built a LeetCode-style platform using React, TypeScript, Redux Toolkit, Express.js and MongoDB, with a Monaco code editor, leaderboard, contests and discussions.
 \item Implemented access/refresh-token authentication with HTTP-only cookies and a Judge0 submission pipeline that runs code against each test case and stops at the first failure.
+\item Added a server-side wrapper that judges function-style solutions in JavaScript and Python against stored test cases, reporting the verdict, runtime and memory of every submission.
 \end{itemize}
 
 \vspace{1pt}
@@ -126,6 +127,7 @@ Jun 2025 -- Jul 2025
 \begin{itemize}
 \item Developed an e-commerce platform with Node.js, Express.js, MongoDB and an HTML/CSS/JavaScript frontend, featuring Razorpay checkout, cart, address and order management.
 \item Secured REST APIs with JWT authentication and bcrypt password hashing; built an admin dashboard with role-based access, product CRUD, order status updates and Chart.js analytics.
+\item Verified payments on the server (price calculation and Razorpay signature check) and reserved stock while a buyer pays, so the last item cannot be sold twice.
 \end{itemize}
 
 \vspace{1pt}
@@ -137,6 +139,7 @@ Jun 2025 -- Jul 2025
 \begin{itemize}
 \item Built a desktop password manager in C++17 and Qt with a master-password login, a password generator and copy-to-clipboard.
 \item Secured the local vault with AES-256-GCM encryption and PBKDF2-HMAC-SHA256 key derivation using OpenSSL.
+\item Converts vaults from the earlier format to the new encrypted format automatically and keeps a backup copy.
 \end{itemize}
 
 % ACHIEVEMENTS
